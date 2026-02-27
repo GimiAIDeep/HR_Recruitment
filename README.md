@@ -1,9 +1,3 @@
-# **PROJECT LIVE LINK**----   https://hr-recruitment-wheat.vercel.app/
-
-
-
-
-
 
 # React + Vite
 
